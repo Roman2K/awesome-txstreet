@@ -10,26 +10,61 @@ created by [@tomx-eth].
 
 ## Official resources
 
-- [Website](https://txstreet.com/) - Portal of official resources, index of
-  forks, former single instance of TxStreet
+- [Website](https://txstreet.com/) - Live TxStreet v3 visualizer, blockchain
+  explorer, and character gallery
+  - [Mods](https://txstreet.com/mods) - Community mod library, TypeScript mod
+    creator, and playable Destruction Mode
+  - [Other versions](https://txstreet.com/versions) - Directory of community
+    forks and inspired projects
+  - [Media archive](https://txstreet.com/d/media) - Coverage, videos, and
+    community highlights
 - [Telegram](https://t.me/txstreetdevs) - Developers discussion group
 - [Instagram](https://www.instagram.com/txstreetcom/)
-- [X/Twitter](https://twitter.com/txstreetCom)
+- [X/Twitter](https://x.com/txstreetCom)
 
 ## Community-run instances
 
-_Known online instances._
+_Known online forks of TxStreet._
 
-- [tx.town](https://tx.town) - Run by [@Roman2K]
-  - Updates [on X/Twitter](https://twitter.com/TxDotTown)
-- [txcity.io](https://txcity.io) - Run by [@web3dopamine]
-  - Updates [on X/Twitter](https://twitter.com/web3dopamine)
-- [txstreets.com](https://txstreets.com) - Run by [Onchain Solutions](https://onchainsol.com)
-  - Updates at [onchainsol.com](https://onchainsol.com)
+- [tx.town](https://tx.town) - Built on TxStreet v3 by [@Roman2K], adding
+  support for privacy streets, live glass-island UI, 10 languages, and a
+  multi-provider backend
+  - [About](https://tx.town/about)
+  - Updates [on X/Twitter](https://x.com/TxDotTown)
+- [txcity.io](https://txcity.io) - Run by [@web3dopamine], featuring NEAR Intent
+  City, the Dash ⇄ Evolution Bridge, and Quantum Bunker
+  - Updates [on X/Twitter](https://x.com/web3dopamine)
+- [gaswithfriends.com](https://gaswithfriends.com) - Featuring Validator City
+  and the PLS ⇄ ETH Bridge
+
+## Inspired by TxStreet
+
+_Independent transaction visualizers built on their own codebases._
+
+- [VeilStreet](https://street.veil-info.org)
+  ([source](https://github.com/ohcee/veil-txstreet)) - Live Canvas 2D
+  privacy-transaction visualizer for Veil (VEIL)
+- [ORE Quarry](https://github.com/raaruofficial/ore-quarry) - 3D (Three.js)
+  visualizer for ORE mining rounds (early scaffold)
 
 ## Source code
 
 _Sources of the various components that make up a TxStreet instance._
+
+### v3
+
+- [v3-frontend](https://github.com/txstreet/v3-frontend) - Visualizer, explorer,
+  launcher, and mod engine (Svelte 5, PixiJS v8)
+- [v3-processor](https://github.com/txstreet/v3-processor) - Go backend for live
+  chain data, mempool reconciliation, and statistics
+- [v3-mods](https://github.com/txstreet/v3-mods) - Community mod catalog,
+  submission process, and validation
+- [v3-registry](https://github.com/txstreet/v3-registry) - Curated project
+  metadata and contract classifications
+- [v3-protocol](https://github.com/txstreet/v3-protocol) - Open relay wire
+  protocol and compatibility tests
+
+### v2 (legacy)
 
 - [Frontend](https://github.com/txstreet/txstreet)
 - [processor](https://github.com/txstreet/processor) - Backend: REST API,
@@ -41,9 +76,9 @@ _Sources of the various components that make up a TxStreet instance._
 - [storage](https://t.me/txstreetdevs/176) - Static resources hosted at
   `storage.txstreet.com`
 
-### Forks
+#### Forks (v2)
 
-_Known forks._
+_Known forks of the v2 stack._
 
 - Of the frontend:
   - [Roman2K/txstreet](https://github.com/Roman2K/txstreet)
@@ -55,14 +90,16 @@ _Known forks._
 
 ## Official announcements
 
-- [Completely community-run](https://twitter.com/txstreetCom/status/1749132283930353809)
+- [TxStreet v3 launch](https://x.com/txstreetCom/status/2135412379814941119)
+  ([@tomxeth's post](https://x.com/tomxeth/status/2135416502442455431))
+- [Completely community-run](https://x.com/txstreetCom/status/1749132283930353809)
 - [Decommissioning of the official instance](https://t.me/txstreetdevs/172)
 - [Phasing out of official instance](https://t.me/MWEB_Testnet/1/21654)
-- [First fork](https://twitter.com/txstreetCom/status/1725159931534340472)
+- [First fork](https://x.com/txstreetCom/status/1725159931534340472)
 - [Open-sourcing of the
-  frontend](https://twitter.com/txstreetCom/status/1691536989580034048)
+  frontend](https://x.com/txstreetCom/status/1691536989580034048)
 - [Vitalik Buterin's
-  endorsement](https://twitter.com/vitalikbuterin/status/1299892964160749570)
+  endorsement](https://x.com/vitalikbuterin/status/1299892964160749570)
 
 ### Litecoin MWEB integration
 
@@ -75,19 +112,14 @@ _Known forks._
 _The mind behind this awesome and successful idea._
 
 - [GitHub][@tomx-eth]
-- [X/Twitter](https://twitter.com/tomxeth)
-- [MoonHeads](https://moonheads.io/) - Official NFTs of TxStreet with perks
+- [X/Twitter](https://x.com/tomxeth)
+- MoonHeads (formerly at ~~`https://moonheads.io/`~~) - Official NFTs of
+  TxStreet with perks (offline)
 
 ## Documentation
 
 - [txstreet-deploy](https://github.com/Roman2K/txstreet-deploy) - Self-hosting
-  tools and instructions
-
-## Hosting services
-
-_Specialized TxStreet hosting: frontend, backend, and full nodes._
-
-- [Onchain Solutions](https://onchainsol.com)
+  tools and instructions (v2)
 
 ## Meta
 
